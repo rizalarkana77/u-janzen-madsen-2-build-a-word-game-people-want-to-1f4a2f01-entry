@@ -1,5 +1,6 @@
 import { WORDS, RARE, TARGETS } from './words.js';
 export function createGame() {
+  // Chain starts from APPLE; five rounds, targets A E O I R.
   return { chain: ['apple'], round: 0, score: 0, over: false, last: '' };
 }
 export function scoreWord(w) {
